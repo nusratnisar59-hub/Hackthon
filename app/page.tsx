@@ -1,5 +1,5 @@
 import Link from "next/link";
-import Navbar from "./components/Navbar";
+
 
 const services = [
   {
@@ -281,51 +281,8 @@ export default function Home() {
 
       </section>
 
-      {/* FOOTER */}
-      <footer className="footer">
-
-        <div className="footer-container">
-
-          <div className="footer-grid">
-
-            <div>
-              <h3>⚡ QuickServe</h3>
-
-              <p>
-                A modern service-booking platform connecting customers
-                with trusted local professionals.
-              </p>
-            </div>
-
-            <div>
-              <h3>Platform</h3>
-              <Link href="/services">Services</Link>
-              <Link href="/providers">Providers</Link>
-              <Link href="/dashboard/customer">Dashboard</Link>
-            </div>
-
-            <div>
-              <h3>Account</h3>
-              <Link href="/login">Login</Link>
-              <Link href="/signup">Sign Up</Link>
-            </div>
-
-            <div>
-              <h3>QuickServe</h3>
-              <Link href="/">About</Link>
-              <Link href="/">Contact</Link>
-              <Link href="/">Support</Link>
-            </div>
-
-          </div>
-
-          <div className="footer-bottom">
-            © 2026 QuickServe. All rights reserved.
-          </div>
-
-        </div>
-
-      </footer>
+      
+      
     </>
   );
 }

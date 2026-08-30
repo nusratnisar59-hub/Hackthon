@@ -10,7 +10,7 @@ export default function ReviewPage() {
   const [submitted, setSubmitted] = useState(false);
 
   const submitReview = (
-    e: React.FormEvent
+    e
   ) => {
     e.preventDefault();
 

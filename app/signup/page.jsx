@@ -1,9 +1,9 @@
 "use client";
-
+export const dynamic = "force-dynamic";
 import { useState } from "react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
-import Navbar from "../components/Navbar";
+
 
 export default function SignupPage() {
   const router = useRouter();
@@ -19,9 +19,7 @@ export default function SignupPage() {
   const [error, setError] = useState("");
 
   const handleChange = (
-    e: React.ChangeEvent<
-      HTMLInputElement | HTMLSelectElement
-    >
+    e
   ) => {
     setForm({
       ...form,
@@ -31,7 +29,7 @@ export default function SignupPage() {
     setError("");
   };
 
-  const handleSubmit = (e: React.FormEvent) => {
+  const handleSubmit = (e) => {
     e.preventDefault();
 
     if (
@@ -63,7 +61,7 @@ export default function SignupPage() {
 
   return (
     <>
-      <Navbar />
+      
 
       <main
         style={{
@@ -268,7 +266,7 @@ const labelStyle = {
 
 const inputStyle = {
   width: "100%",
-  boxSizing: "border-box" as const,
+  boxSizing: "border-box",
   padding: "14px 15px",
   border: "1px solid #e2e8f0",
   borderRadius: "11px",
